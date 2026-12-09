@@ -734,6 +734,7 @@ export function setupSabrScheme(sabrData, getPlayer, getManifest, playerWidth, p
       selectedCaptionFormatIds: [],
       initializationFormatIds: isInit ? [] : [audioFormatId, videoFormatId],
       bufferedRanges,
+      partialSegments: [],
       streamerContext: {
         poToken,
         clientInfo,
